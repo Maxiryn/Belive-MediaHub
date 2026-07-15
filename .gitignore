@@ -1,0 +1,42 @@
+# Secret configuration
+.env
+.env.*
+config.local.php
+database.local.php
+credentials.json
+client_secret*.json
+*secret*.json
+
+# User uploads and generated media
+uploads/
+storage/uploads/
+generated/
+exports/
+temp/
+tmp/
+cache/
+logs/
+*.log
+
+# Dependencies
+vendor/
+node_modules/
+
+# Database backups
+*.sql
+*.sqlite
+*.db
+
+# Keep a safe database structure file if created
+!database/schema.sql
+
+# Large archive files
+*.zip
+*.rar
+*.7z
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
